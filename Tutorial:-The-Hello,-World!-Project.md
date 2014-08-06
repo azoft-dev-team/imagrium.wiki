@@ -208,3 +208,32 @@ You should see this:
  [![Hello, World Mobile App Test Automation Run](http://img.youtube.com/vi/ztDw4O-rK_Y/0.jpg)](http://www.youtube.com/watch?v=ztDw4O-rK_Y)
 
 If you are lazy to write code, [get the ready code here][28] and substitute the directories of the default github project with the archive contents.
+
+  [1]: http://www.sikuli.org/ "Sikuli"
+  [2]: http://www.jython.org "Jython"
+  [3]: http://ant.apache.org/ "Apache Ant"
+  [4]: http://pydev.org/ "PyDev"
+  [5]: http://jenkins-ci.org/ "Jenkins"
+  [6]: http://www.genymotion.com "Genymotion"
+  [7]: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+  [8]: https://www.virtualbox.org/wiki/Downloads
+  [9]: http://www.genymotion.com "Genymotion"
+  [10]: http://developer.android.com/sdk/index.html
+  [11]: https://code.google.com/p/tesseract-ocr/ "Tesseract OCR"
+  [12]: http://ant.apache.org/ "Apache Ant"
+  [13]: https://github.com/phonegap/ios-sim
+  [14]: https://www.npmjs.org/
+  [15]: http://brew.sh/
+  [16]: https://drive.google.com/file/d/0B0RtsuDjIW5BQ0ZVYUNVQlZqMms/edit?usp=sharing
+  [17]: https://drive.google.com/file/d/0B0RtsuDjIW5BdFJma3lVSTdmT0k/edit?usp=sharing
+  [18]: http://doc.sikuli.org/match.html
+  [19]: https://docs.python.org/2/library/configparser.html
+  [20]: http://i.imgur.com/6zpDrDr.png "Create a git project dialog"
+  [21]: http://i.imgur.com/Ro3VwAf.png
+  [22]: http://i.imgur.com/vSuFKLH.png
+  [23]: http://i.imgur.com/fI0x6P6.png
+  [24]: http://i.imgur.com/GYLWqFm.png
+  [25]: #pages-organization
+  [26]: http://i.imgur.com/QCTOE6b.png
+  [27]: #field-definition-and-localization
+  [28]: https://drive.google.com/file/d/0B0RtsuDjIW5BLWZLbGxWTGh6M1k/edit?usp=sharing
